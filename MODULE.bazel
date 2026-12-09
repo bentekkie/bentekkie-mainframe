@@ -44,7 +44,7 @@ go_deps.module_override(
 
 bazel_dep(name = "aspect_rules_ts", version = "3.10.1")
 bazel_dep(name = "aspect_rules_js", version = "3.6.1")
-bazel_dep(name = "protobuf", version = "36.2")
+bazel_dep(name = "protobuf", version = "37.0")
 bazel_dep(name = "rules_pkg", version = "1.3.0")
 bazel_dep(name = "rules_proto", version = "7.1.0")
 
