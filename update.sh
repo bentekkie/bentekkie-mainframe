@@ -3,6 +3,6 @@
 set -e
 set -x
 
-docker compose pull
-docker compose up -d --wait --remove-orphans
+docker compose --profile prod pull
+docker compose --profile prod up -d --wait --remove-orphans
 docker image prune -f
