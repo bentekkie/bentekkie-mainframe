@@ -14,6 +14,19 @@ services:
       timeout: 5s
       retries: 6
       start_period: 10s
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+    restart: always
+  watchtower:
+    image: nickfedor/watchtower:latest
+    profiles:
+      - prod
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - WATCHTOWER_LABEL_ENABLE=true
+      - WATCHTOWER_CLEANUP=true
+      - WATCHTOWER_POLL_INTERVAL=300
     restart: always
   postgresProd:
     image: postgres:15-alpine
