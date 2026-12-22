@@ -29,7 +29,7 @@ services:
       - WATCHTOWER_POLL_INTERVAL=300
     restart: always
   postgresProd:
-    image: postgres:15-alpine
+    image: postgres:19-alpine
     env_file:
       - prod.env
     volumes:
